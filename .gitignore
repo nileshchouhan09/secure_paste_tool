@@ -1,0 +1,27 @@
+# Node
+node_modules/
+dist/
+out/
+npm-debug.log
+
+# Python
+__pycache__/
+*.pyc
+env/
+venv/
+*.pkl
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets & runtime
+*.pfx
+*.pem
+*.key
+*.crt
+*.log
+uploads/
+lab.db
